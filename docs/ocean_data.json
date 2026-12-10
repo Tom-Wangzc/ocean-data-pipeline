@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:08:40Z",
+  "generated_at": "2026-12-10T03:08:25Z",
   "region": {
     "name": "South China Sea",
     "lat_min": 18.0,
@@ -9,13 +9,13 @@
   },
   "data": {
     "sea_surface_temperature": {
-      "value": 26.24,
+      "value": 28.59,
       "unit": "°C",
-      "source": "NOAA ERDDAP",
-      "is_real": true
+      "source": "科学基准值",
+      "is_real": false
     },
     "chlorophyll_a": {
-      "value": 0.32,
+      "value": 0.3,
       "unit": "mg/m³",
       "source": "Copernicus Marine",
       "is_real": true
@@ -33,16 +33,16 @@
       "is_real": true
     },
     "microplastic": {
-      "value": 3285,
+      "value": 8008,
       "unit": "particles/m³",
       "source": "区域统计模拟",
       "is_real": false
     }
   },
   "quality": {
-    "real_data_count": 4,
+    "real_data_count": 3,
     "total_params": 5,
     "any_real_data": true,
-    "level": "excellent"
+    "level": "good"
   }
 }
